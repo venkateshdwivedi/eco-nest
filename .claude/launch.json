@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "eco-nest",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5185",
+        "--bind",
+        "127.0.0.1"
+      ],
+      "port": 5185
+    }
+  ]
+}
